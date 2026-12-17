@@ -1,6 +1,6 @@
 # CMX One
 
-**Die Business-Plattform auf dem eigenen Server.** Kontakte, Artikel, Belege und Zahlungen, Projekte, Aufgaben und Tickets, Dateien und Tresor, Kalender, Videokonferenzen, E-Mail, Server und Websites in einer Anwendung, auf deinem eigenen Server, mit deinen Daten. Freie Software unter der AGPL-3.0.
+**Die Business-Plattform auf dem eigenen Server.** Kontakte, Artikel, Belege und Zahlungen, Projekte, Aufgaben und Tickets, Dateien und Tresor, Kalender, Videokonferenzen, E-Mail, Server sowie Websites und Hosting (Astro und WordPress nebeneinander) in einer Anwendung, auf deinem eigenen Server, mit deinen Daten. Freie Software unter der AGPL-3.0.
 
 ## Schnellstart
 
