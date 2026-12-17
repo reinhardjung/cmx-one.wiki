@@ -31,6 +31,16 @@ curl -fsSL https://raw.githubusercontent.com/reinhardjung/cmx-one/main/install.s
 Der Installer ist erneut ausführbar; vorhandene `.env` und Secrets bleiben. Ohne Rückfragen:
 `CMX_BASE_DOMAIN=beispiel.ch CMX_YES=1 bash install.sh`
 
+## Installation prüfen
+
+Prüft DNS, HTTPS, Container und Dienste; ändert nichts:
+
+```sh
+cd /opt/cmx-one && sudo deploy/cmx.sh doctor
+```
+
+Aktualisieren: siehe [[Updates]].
+
 ## Adressen
 
 | Adresse | Zweck |
