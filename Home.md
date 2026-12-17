@@ -20,7 +20,7 @@ curl -fsSL https://raw.githubusercontent.com/reinhardjung/cmx-one/main/install.s
 
 ## Weitere Quellen
 
-- Projektseite: https://reinhardjung.github.io/cmx-one/
+- Projektseite: https://github.one.cloudmeister.ch/
 - Releases: https://github.com/reinhardjung/cmx-one/releases
 - Ausführliche Betriebsdoku im Repository: [`deploy/README.md`](https://github.com/reinhardjung/cmx-one/blob/main/deploy/README.md)
 
