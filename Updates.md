@@ -4,7 +4,7 @@ Releases werden nur auf GitHub veröffentlicht (Tests und Abbilder). **Kein Serv
 
 ## In CMX One
 
-Unter **System → Updates** (nur Administration): Version wählen oder Kachel „Neueste“ anklicken. Der Update-Dienst des Servers führt das Update aus: Sicherung, Umstellung, bei Fehlern zurück. Zustand und Protokoll erscheinen auf der Seite.
+Ab Version 1.0.23 unter **System → Updates** (nur Administration): Version wählen oder Kachel „Neueste“ anklicken. Der Update-Dienst des Servers führt das Update aus: Sicherung, Umstellung, bei Fehlern zurück. Zustand und Protokoll erscheinen auf der Seite.
 
 ## Auf dem Server
 
